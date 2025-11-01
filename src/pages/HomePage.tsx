@@ -1,3 +1,10 @@
+import { Typography } from "@mui/material";
+import MainLayout from "../shared/components/MainLayout";
+
 export default function HomePage() {
-  return <h1>Welcome to Learn Japanese alphabet!</h1>;
+  return (
+    <MainLayout>
+      <Typography variant="h2">Welcome to Learn Japanese alphabet!</Typography>
+    </MainLayout>
+  );
 }
