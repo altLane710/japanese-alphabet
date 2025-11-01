@@ -1,9 +1,10 @@
+import { Typography } from "@mui/material";
 import "./App.css";
 
 function App() {
   return (
     <>
-      <h1>Welcome to Learn Japanese alphabet!</h1>
+      <Typography variant="h1">Welcome to Learn Japanese alphabet!</Typography>
     </>
   );
 }
