@@ -12,6 +12,7 @@ export default function MainLayout({ children }: { children: ReactNode }) {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
+        color: theme.palette.common.white,
         background: `linear-gradient(135deg, ${theme.palette.primary.main} 0%, ${theme.palette.secondary.main} 100%)`,
       }}
     >
