@@ -1,5 +1,6 @@
 import { Typography } from "@mui/material";
-import MainLayout from "../shared/components/MainLayout";
+
+import MainLayout from "@/shared/layouts/MainLayout.tsx";
 
 export default function HomePage() {
   return (
