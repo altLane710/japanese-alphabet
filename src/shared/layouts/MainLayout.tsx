@@ -7,8 +7,10 @@ export default function MainLayout({ children }: { children: ReactNode }) {
   return (
     <Box
       sx={{
-        height: "100vh",
+        minHeight: "100vh",
+        height: "max(100vh, 100%)",
         display: "flex",
+        padding: 4,
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",

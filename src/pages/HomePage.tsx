@@ -1,7 +1,8 @@
 import { Typography } from "@mui/material";
 
 import MainLayout from "@/shared/layouts/MainLayout.tsx";
-import KanaSelection from "@/features/KanaSelection/components/KanaSelection";
+
+import KanaSelection from "@/features/KanaSelection";
 
 export default function HomePage() {
   return (
@@ -9,7 +10,7 @@ export default function HomePage() {
       <Typography variant="h4" paddingBottom="2rem">
         Добро пожаловать в изучаем японскую азбуку!
       </Typography>
-      <KanaSelection></KanaSelection>
+      <KanaSelection />
     </MainLayout>
   );
 }
