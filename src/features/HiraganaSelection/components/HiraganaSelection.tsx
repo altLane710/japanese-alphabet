@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 import {
   Box,
   Grid,
@@ -13,59 +11,23 @@ import {
 
 import { ExpandMore } from "@mui/icons-material";
 
+import { createSymbolId, useKanaStore } from "@/shared/stores/kanaStore";
+
 import hiraganaData from "../data/hiragana-data.json";
 import type { KanaSymbol, HiraganaRow } from "../types";
 
 import KanaCard from "./KanaCard";
 
-const generateSymbolId = (rowIndex: number, symbolIndex: number) =>
-  `${rowIndex}-${symbolIndex}`;
-
 export default function HiraganaSelection() {
-  const [selectedSymbols, setSelectedSymbols] = useState<Set<string>>(
-    new Set()
-  );
-
-  const handleSymbolSelection = (rowIndex: number, symbolIndex: number) => {
-    const symbolId = generateSymbolId(rowIndex, symbolIndex);
-    const newSelectedSymbols = new Set(selectedSymbols);
-
-    if (newSelectedSymbols.has(symbolId)) {
-      newSelectedSymbols.delete(symbolId);
-    } else {
-      newSelectedSymbols.add(symbolId);
-    }
-
-    setSelectedSymbols(newSelectedSymbols);
-  };
-
-  const handleSelectRow = (rowIndex: number, symbols: KanaSymbol[]) => {
-    const newSelectedSymbols = new Set(selectedSymbols);
-
-    const allSelected = symbols.every((_, symbolIndex) =>
-      newSelectedSymbols.has(generateSymbolId(rowIndex, symbolIndex))
-    );
-
-    if (allSelected) {
-      symbols.forEach((_, symbolIndex) => {
-        newSelectedSymbols.delete(generateSymbolId(rowIndex, symbolIndex));
-      });
-    } else {
-      symbols.forEach((_, symbolIndex) => {
-        newSelectedSymbols.add(generateSymbolId(rowIndex, symbolIndex));
-      });
-    }
-
-    setSelectedSymbols(newSelectedSymbols);
-  };
+  const kanaStore = useKanaStore();
 
   const renderKanaSymbol = (
     symbol: KanaSymbol,
     symbolIndex: number,
     rowIndex: number
   ) => {
-    const symbolId = generateSymbolId(rowIndex, symbolIndex);
-    const isSymbolSelected = selectedSymbols.has(symbolId);
+    const symbolId = createSymbolId(rowIndex, symbolIndex);
+    const isSymbolSelected = kanaStore.isSelected(symbolId);
 
     return (
       <Grid size="grow">
@@ -73,7 +35,7 @@ export default function HiraganaSelection() {
           key={`symbol.kana${symbolIndex}`}
           isSelected={isSymbolSelected}
           symbol={symbol}
-          onClick={() => handleSymbolSelection(rowIndex, symbolIndex)}
+          onClick={() => kanaStore.toggleSymbol(symbolId)}
         ></KanaCard>
       </Grid>
     );
@@ -81,9 +43,9 @@ export default function HiraganaSelection() {
 
   const renderRow = (row: HiraganaRow, rowIndex: number) => {
     const symbolsInRow = row.symbols.length;
-    const selectedSymbolsInRow = Array.from(selectedSymbols).filter((id) =>
-      id.startsWith(`${rowIndex}-`)
-    ).length;
+
+    const selectedSymbolsInRow =
+      kanaStore.getSelectedSymbolsByRow(rowIndex).length;
 
     return (
       <Grid size={{ xs: 12 }}>
@@ -109,7 +71,12 @@ export default function HiraganaSelection() {
                   label="Выбрать все"
                   onClick={(e) => {
                     e.stopPropagation();
-                    handleSelectRow(rowIndex, row.symbols);
+
+                    kanaStore.selectRow(
+                      row.symbols.map((_, symbolIndex) =>
+                        createSymbolId(rowIndex, symbolIndex)
+                      )
+                    );
                   }}
                 />
               </Stack>
