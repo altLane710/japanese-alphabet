@@ -1,284 +1,282 @@
-{
-  "rows": [
-    {
-      "name": "Основной ряд (gojūon)",
-      "symbols": [
-        {
-          "hiragana": "あ",
-          "romaji": "a",
-          "translation": "а"
-        },
-        {
-          "hiragana": "い",
-          "romaji": "i",
-          "translation": "и"
-        },
-        {
-          "hiragana": "う",
-          "romaji": "u",
-          "translation": "у"
-        },
-        {
-          "hiragana": "え",
-          "romaji": "e",
-          "translation": "э"
-        },
-        {
-          "hiragana": "お",
-          "romaji": "o",
-          "translation": "о"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ka'",
-      "symbols": [
-        {
-          "hiragana": "か",
-          "romaji": "ka",
-          "translation": "ка"
-        },
-        {
-          "hiragana": "き",
-          "romaji": "ki",
-          "translation": "ки"
-        },
-        {
-          "hiragana": "く",
-          "romaji": "ku",
-          "translation": "ку"
-        },
-        {
-          "hiragana": "け",
-          "romaji": "ke",
-          "translation": "кэ"
-        },
-        {
-          "hiragana": "こ",
-          "romaji": "ko",
-          "translation": "ко"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'sa'",
-      "symbols": [
-        {
-          "hiragana": "さ",
-          "romaji": "sa",
-          "translation": "са"
-        },
-        {
-          "hiragana": "し",
-          "romaji": "shi",
-          "translation": "си"
-        },
-        {
-          "hiragana": "す",
-          "romaji": "su",
-          "translation": "су"
-        },
-        {
-          "hiragana": "せ",
-          "romaji": "se",
-          "translation": "сэ"
-        },
-        {
-          "hiragana": "そ",
-          "romaji": "so",
-          "translation": "со"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ta'",
-      "symbols": [
-        {
-          "hiragana": "た",
-          "romaji": "ta",
-          "translation": "та"
-        },
-        {
-          "hiragana": "ち",
-          "romaji": "chi",
-          "translation": "чи"
-        },
-        {
-          "hiragana": "つ",
-          "romaji": "tsu",
-          "translation": "цу"
-        },
-        {
-          "hiragana": "て",
-          "romaji": "te",
-          "translation": "тэ"
-        },
-        {
-          "hiragana": "と",
-          "romaji": "to",
-          "translation": "то"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'na'",
-      "symbols": [
-        {
-          "hiragana": "な",
-          "romaji": "na",
-          "translation": "на"
-        },
-        {
-          "hiragana": "に",
-          "romaji": "ni",
-          "translation": "ни"
-        },
-        {
-          "hiragana": "ぬ",
-          "romaji": "nu",
-          "translation": "ну"
-        },
-        {
-          "hiragana": "ね",
-          "romaji": "ne",
-          "translation": "нэ"
-        },
-        {
-          "hiragana": "の",
-          "romaji": "no",
-          "translation": "но"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ha'",
-      "symbols": [
-        {
-          "hiragana": "は",
-          "romaji": "ha",
-          "translation": "ха"
-        },
-        {
-          "hiragana": "ひ",
-          "romaji": "hi",
-          "translation": "хи"
-        },
-        {
-          "hiragana": "ふ",
-          "romaji": "fu",
-          "translation": "фу"
-        },
-        {
-          "hiragana": "へ",
-          "romaji": "he",
-          "translation": "хэ"
-        },
-        {
-          "hiragana": "ほ",
-          "romaji": "ho",
-          "translation": "хо"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ma'",
-      "symbols": [
-        {
-          "hiragana": "ま",
-          "romaji": "ma",
-          "translation": "ма"
-        },
-        {
-          "hiragana": "み",
-          "romaji": "mi",
-          "translation": "ми"
-        },
-        {
-          "hiragana": "む",
-          "romaji": "mu",
-          "translation": "му"
-        },
-        {
-          "hiragana": "め",
-          "romaji": "me",
-          "translation": "мэ"
-        },
-        {
-          "hiragana": "も",
-          "romaji": "mo",
-          "translation": "мо"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ya'",
-      "symbols": [
-        {
-          "hiragana": "や",
-          "romaji": "ya",
-          "translation": "я"
-        },
-        {
-          "hiragana": "ゆ",
-          "romaji": "yu",
-          "translation": "ю"
-        },
-        {
-          "hiragana": "よ",
-          "romaji": "yo",
-          "translation": "ё"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'ra'",
-      "symbols": [
-        {
-          "hiragana": "ら",
-          "romaji": "ra",
-          "translation": "ра"
-        },
-        {
-          "hiragana": "り",
-          "romaji": "ri",
-          "translation": "ри"
-        },
-        {
-          "hiragana": "る",
-          "romaji": "ru",
-          "translation": "ру"
-        },
-        {
-          "hiragana": "れ",
-          "romaji": "re",
-          "translation": "рэ"
-        },
-        {
-          "hiragana": "ろ",
-          "romaji": "ro",
-          "translation": "ро"
-        }
-      ]
-    },
-    {
-      "name": "Ряд 'wa'",
-      "symbols": [
-        {
-          "hiragana": "わ",
-          "romaji": "wa",
-          "translation": "ва"
-        },
-        {
-          "hiragana": "を",
-          "romaji": "wo",
-          "translation": "о (объектный)"
-        },
-        {
-          "hiragana": "ん",
-          "romaji": "n",
-          "translation": "н"
-        }
-      ]
-    }
-  ]
-}
+[
+  {
+    "name": "Основной ряд (gojūon)",
+    "symbols": [
+      {
+        "kana": "あ",
+        "romaji": "a",
+        "translation": "а"
+      },
+      {
+        "kana": "い",
+        "romaji": "i",
+        "translation": "и"
+      },
+      {
+        "kana": "う",
+        "romaji": "u",
+        "translation": "у"
+      },
+      {
+        "kana": "え",
+        "romaji": "e",
+        "translation": "э"
+      },
+      {
+        "kana": "お",
+        "romaji": "o",
+        "translation": "о"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ka'",
+    "symbols": [
+      {
+        "kana": "か",
+        "romaji": "ka",
+        "translation": "ка"
+      },
+      {
+        "kana": "き",
+        "romaji": "ki",
+        "translation": "ки"
+      },
+      {
+        "kana": "く",
+        "romaji": "ku",
+        "translation": "ку"
+      },
+      {
+        "kana": "け",
+        "romaji": "ke",
+        "translation": "кэ"
+      },
+      {
+        "kana": "こ",
+        "romaji": "ko",
+        "translation": "ко"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'sa'",
+    "symbols": [
+      {
+        "kana": "さ",
+        "romaji": "sa",
+        "translation": "са"
+      },
+      {
+        "kana": "し",
+        "romaji": "shi",
+        "translation": "си"
+      },
+      {
+        "kana": "す",
+        "romaji": "su",
+        "translation": "су"
+      },
+      {
+        "kana": "せ",
+        "romaji": "se",
+        "translation": "сэ"
+      },
+      {
+        "kana": "そ",
+        "romaji": "so",
+        "translation": "со"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ta'",
+    "symbols": [
+      {
+        "kana": "た",
+        "romaji": "ta",
+        "translation": "та"
+      },
+      {
+        "kana": "ち",
+        "romaji": "chi",
+        "translation": "чи"
+      },
+      {
+        "kana": "つ",
+        "romaji": "tsu",
+        "translation": "цу"
+      },
+      {
+        "kana": "て",
+        "romaji": "te",
+        "translation": "тэ"
+      },
+      {
+        "kana": "と",
+        "romaji": "to",
+        "translation": "то"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'na'",
+    "symbols": [
+      {
+        "kana": "な",
+        "romaji": "na",
+        "translation": "на"
+      },
+      {
+        "kana": "に",
+        "romaji": "ni",
+        "translation": "ни"
+      },
+      {
+        "kana": "ぬ",
+        "romaji": "nu",
+        "translation": "ну"
+      },
+      {
+        "kana": "ね",
+        "romaji": "ne",
+        "translation": "нэ"
+      },
+      {
+        "kana": "の",
+        "romaji": "no",
+        "translation": "но"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ha'",
+    "symbols": [
+      {
+        "kana": "は",
+        "romaji": "ha",
+        "translation": "ха"
+      },
+      {
+        "kana": "ひ",
+        "romaji": "hi",
+        "translation": "хи"
+      },
+      {
+        "kana": "ふ",
+        "romaji": "fu",
+        "translation": "фу"
+      },
+      {
+        "kana": "へ",
+        "romaji": "he",
+        "translation": "хэ"
+      },
+      {
+        "kana": "ほ",
+        "romaji": "ho",
+        "translation": "хо"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ma'",
+    "symbols": [
+      {
+        "kana": "ま",
+        "romaji": "ma",
+        "translation": "ма"
+      },
+      {
+        "kana": "み",
+        "romaji": "mi",
+        "translation": "ми"
+      },
+      {
+        "kana": "む",
+        "romaji": "mu",
+        "translation": "му"
+      },
+      {
+        "kana": "め",
+        "romaji": "me",
+        "translation": "мэ"
+      },
+      {
+        "kana": "も",
+        "romaji": "mo",
+        "translation": "мо"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ya'",
+    "symbols": [
+      {
+        "kana": "や",
+        "romaji": "ya",
+        "translation": "я"
+      },
+      {
+        "kana": "ゆ",
+        "romaji": "yu",
+        "translation": "ю"
+      },
+      {
+        "kana": "よ",
+        "romaji": "yo",
+        "translation": "ё"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'ra'",
+    "symbols": [
+      {
+        "kana": "ら",
+        "romaji": "ra",
+        "translation": "ра"
+      },
+      {
+        "kana": "り",
+        "romaji": "ri",
+        "translation": "ри"
+      },
+      {
+        "kana": "る",
+        "romaji": "ru",
+        "translation": "ру"
+      },
+      {
+        "kana": "れ",
+        "romaji": "re",
+        "translation": "рэ"
+      },
+      {
+        "kana": "ろ",
+        "romaji": "ro",
+        "translation": "ро"
+      }
+    ]
+  },
+  {
+    "name": "Ряд 'wa'",
+    "symbols": [
+      {
+        "kana": "わ",
+        "romaji": "wa",
+        "translation": "ва"
+      },
+      {
+        "kana": "を",
+        "romaji": "wo",
+        "translation": "о"
+      },
+      {
+        "kana": "ん",
+        "romaji": "n",
+        "translation": "н"
+      }
+    ]
+  }
+]

@@ -1,12 +1,12 @@
-export interface HiraganaSymbol {
-  hiragana: string;
+export interface KanaSymbol {
+  kana: string;
   romaji: string;
   translation: string;
 }
 
 export interface HiraganaRow {
   name: string;
-  symbols: HiraganaSymbol[];
+  symbols: KanaSymbol[];
 }
 
 export interface HiraganaData {
