@@ -96,9 +96,11 @@ export default function HiraganaSelection() {
 
   return (
     <Box sx={{ maxWidth: "md", mx: "auto", p: 2 }}>
-      <Grid container spacing={2}>
-        {hiraganaData.map(renderRow)}
-      </Grid>
+      <Box sx={{ mb: 3 }}>
+        <Grid container spacing={2}>
+          {hiraganaData.map(renderRow)}
+        </Grid>
+      </Box>
     </Box>
   );
 }

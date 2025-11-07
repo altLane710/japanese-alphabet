@@ -1,5 +1,5 @@
 import type { ReactNode } from "react";
-import { Box, useTheme } from "@mui/material";
+import { Box, lighten, useTheme } from "@mui/material";
 
 export default function MainLayout({ children }: { children: ReactNode }) {
   const theme = useTheme();
@@ -15,7 +15,10 @@ export default function MainLayout({ children }: { children: ReactNode }) {
         alignItems: "center",
         justifyContent: "center",
         color: theme.palette.common.white,
-        background: `linear-gradient(135deg, ${theme.palette.primary.main} 0%, ${theme.palette.secondary.main} 100%)`,
+        background: `linear-gradient(135deg, ${lighten(
+          theme.palette.primary.main,
+          0.3
+        )} 0%, ${lighten(theme.palette.secondary.main, 0.3)} 100%)`,
       }}
     >
       {children}
